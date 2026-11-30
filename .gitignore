@@ -1,0 +1,8 @@
+*.class
+bin/
+build/
+target/
+.metadata/
+*.log
+.DS_Store
+Thumbs.db
